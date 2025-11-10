@@ -1,5 +1,8 @@
 .cuadro{
-    background-color: blueviolet;
+    background-color: rgb(151, 114, 194);
     width: 200px;
     height: 200px;
+    border-radius: 10px;
+    margin: 10px;
+    border-radius: 50%;
 }
